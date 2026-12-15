@@ -1,6 +1,6 @@
 cask "refx-cloud" do
-  version "3.1.8"
-  sha256 "45add7bef62231267508df9bb470440861e23e28300be388ca27f1c34b52e649"
+  version "3.1.11"
+  sha256 "05fc11dc16c067e0e052123564d652b8f9482397258e089fe0653210b47c4308"
 
   url "https://cloud.refx.com/update/reFX_Cloud_#{version}.pkg"
   name "reFX Cloud Application"
