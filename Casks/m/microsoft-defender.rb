@@ -1,6 +1,6 @@
 cask "microsoft-defender" do
-  version "101.26092.0009"
-  sha256 "58448d6b845b23ee83881a92e8eaa5508c381371a6922066ef1c4b4a38829adf"
+  version "101.26102.0009"
+  sha256 "096450184f93436748c8e05705f3d71c84d331086517672a7806434d32d80924"
 
   url "https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Defender_#{version}_Individuals_Installer.pkg"
   name "Microsoft Defender for Endpoint"
